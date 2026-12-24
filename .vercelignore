@@ -1,0 +1,6 @@
+scratch
+test-results
+playwright-report
+.playwright
+.env.local
+.env
